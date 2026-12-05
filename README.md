@@ -31,11 +31,9 @@ A RESTful Blog API built with Django REST Framework, featuring JWT authenticatio
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd Blog
+git clone https://github.com/khattaksalman/Django-Blog-API.git
+cd Django-Blog-API
 ```
-
-Replace `YOUR_REPOSITORY_URL` with your actual GitHub repository URL.
 
 ### 2. Create a Virtual Environment
 
@@ -51,6 +49,12 @@ python -m venv venv
 .\venv\Scripts\Activate.ps1
 ```
 
+**macOS / Linux:**
+
+```bash
+source venv/bin/activate
+```
+
 ### 4. Install Dependencies
 
 ```bash
@@ -61,14 +65,23 @@ pip install -r requirements.txt
 
 Copy `.env.example` and rename the copy to `.env`.
 
-Add your own database credentials:
+Add your own values:
 
 ```env
+SECRET_KEY=your_secret_key_here
+DEBUG=True
+
 DB_NAME=your_database_name
 DB_USER=your_username
 DB_PASSWORD=your_password_here
 DB_HOST=localhost
 DB_PORT=3306
+```
+
+To generate a new secret key, run:
+
+```bash
+python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
 ```
 
 ### 6. Create a MySQL Database
@@ -131,3 +144,4 @@ Authorization: Bearer <access_token>
 - Filter by category: `/api/auth/posts/?category=1`
 - Filter by author: `/api/auth/posts/?author=2`
 - Order by newest first: `/api/auth/posts/?ordering=-created_at`
+- Pagination: `/api/auth/posts/?page=2`
