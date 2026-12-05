@@ -16,7 +16,8 @@ A RESTful Blog API built with Django REST Framework, featuring JWT authenticatio
 - Order posts by title and creation date
 - Pagination (10 posts per page)
 - Category listing
-
+- Swagger API Documentation using drf-spectacular
+- Interactive API testing with JWT Authentication
 ## Tech Stack
 
 - Python
@@ -145,3 +146,13 @@ Authorization: Bearer <access_token>
 - Filter by author: `/api/auth/posts/?author=2`
 - Order by newest first: `/api/auth/posts/?ordering=-created_at`
 - Pagination: `/api/auth/posts/?page=2`
+
+## API Documentation
+
+Swagger UI:
+
+http://127.0.0.1:8000/api/docs/
+
+OpenAPI Schema:
+
+http://127.0.0.1:8000/api/schema/
