@@ -194,3 +194,8 @@ SIMPLE_JWT = {
 
 LOGIN_REDIRECT_URL = '/api/auth/posts/'
 LOGOUT_REDIRECT_URL = '/api/auth/posts/'
+SPECTACULAR_SETTINGS = {
+    'TITLE': 'Blog API',
+    'DESCRIPTION': 'A RESTful Blog API built with Django REST Framework.',
+    'VERSION': '1.0.0',
+}

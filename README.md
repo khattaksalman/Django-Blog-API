@@ -18,6 +18,7 @@ A RESTful Blog API built with Django REST Framework, featuring JWT authenticatio
 - Category listing
 - Swagger API Documentation using drf-spectacular
 - Interactive API testing with JWT Authentication
+- Interactive API documentation with Swagger UI
 ## Tech Stack
 
 - Python
@@ -156,3 +157,7 @@ http://127.0.0.1:8000/api/docs/
 OpenAPI Schema:
 
 http://127.0.0.1:8000/api/schema/
+
+Swagger UI:
+
+http://127.0.0.1:8000/api/docs/
